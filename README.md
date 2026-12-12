@@ -104,7 +104,7 @@ Tests load the actual extension in Chromium against local chat-editor fixtures w
 
 ## Source
 
-Imported from `token-saver-FULL-REPO-v5.1.zip` (extension version 5.1.0), then updated to 5.1.1 with send-button support. The original import is retained in the Git history. The `LICENSE` file supplied with the archive is preserved in this repository.
+Imported from `token-saver-FULL-REPO-v5.1.zip` (extension version 5.1.0), then updated to 5.1.1 with send-button support. The original import is retained in the Git history. The license is now all rights reserved (כל הזכויות שמורות), see `LICENSE`.
 
 Version **5.1.2** introduces the new token-flow identity and product website. The original coin-and-bubble artwork has been removed from the current source tree.
 
